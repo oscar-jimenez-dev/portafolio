@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi portafolio web</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!--Barra de navegacion-->
+  <header class="navbar">
+    <div class="contenedor nav-contenido">
+      <div class="nav-izquierda">
+        <a href="#inicio" class="logo">Mi portafolio.</a>
+
+        <div id="nav-menu" class="nav-menu">
+          <nav aria-label="Navegación principal">
+            <ul class="nav-links">
+              <li><a href="#inicio" class="enlace-activo">Inicio</a></li>
+              <li><a href="#proyectos">Proyectos</a></li>
+              <li><a href="#experiencia">Experiencia</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <div class="nav-derecha">
+        
+        <button
+          id="btn-menu"
+          class="btn-hamburguesa"
+          type="button"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!--Seccion principal-->
+    <section id="inicio" class="hero contenedor">
+      <div class="hero-foto">
+        <img src="C:\Users\oscar\Desktop\portafolio\imagenes\mifoto.jpeg" alt="Foto de perfil de Oscar Eduardo Jiménez Peralta">
+      </div>
+
+      <div class="hero-info">
+        <span class="etiqueta">Mi portafolio y mi CV</span>
+        <h1>Oscar Eduardo Jiménez Peralta</h1>
+        <p class="resumen">
+          Técnico en Informática con bases en programación y enfoque práctico en electrónica, diagnóstico electrico y estudiante de ingenieria en sistemas automotrices.
+        </p>
+
+        <div class="estudios-grid">
+          <div class="estudio-caja">
+            <h3>Lo que estudié</h3>
+            <p><strong>Técnico en Informática</strong></p>
+            <small>CECyT 14 "Luis Enrique Erro"  IPN</small>
+          </div>
+          <div class="estudio-caja">
+            <h3>Lo que estudio actualmente</h3>
+            <p><strong>Ingeniería en Sistemas Automotrices y Técnico en electronica automotriz</strong></p>
+            <small>ESIME Ticomán  IPN y Electrónica Automotriz CEDVA</small>
+          </div>
+        </div>
+
+        <div class="skills">
+          <span>C++</span>
+          <span>Python</span>
+          <span>SQL</span>
+          <span>HTML · CSS · JS</span>
+          <span>Fusion 360 / AutoCAD</span>
+          <span>Diagnóstico OBD2 y uso de herramienta de diagnóstico</span>
+        </div>
+
+        <div class="hero-botones">
+          <a href="#proyectos" class="btn-primario">Ver proyectos</a>
+          <a href="#experiencia" class="btn-secundario">Mi experiencia</a>
+          <a href="C:\Users\oscar\Desktop\portafolio\CV JimenezPeraltaOscarE.pdf" class="btn-secundario" download="CV-Oscar-Eduardo-Jimenez-Peralta.pdf">Descargar CV</a>
+          
+        </div>
+      </div>
+    </section>
+
+    <!--Mis proyectos-->
+    <section id="proyectos" class="seccion contenedor">
+      <h2>Mis Proyectos</h2>
+      <p class="subtitulo">Mis diferentes proyectos de la universidad y de CEDVA</p>
+
+      
+      <div class="filtros" role="group" aria-label="Navegar y filtrar proyectos por área">
+        <a href="#lista-proyectos" class="filtro-btn activo" data-categoria="todos">Todos</a>
+        <a href="#proyecto-electronica" class="filtro-btn" data-categoria="electronica">Electrónica</a>
+        <a href="#proyecto-cad" class="filtro-btn" data-categoria="ingenieria">Diseño CAD / Ingeniería</a>
+        <a href="#proyecto-software" class="filtro-btn" data-categoria="software">Software</a>
+      </div>
+
+      <div id="lista-proyectos" class="proyectos-grid">
+        <!--Proyecto de electronica-->
+        <article id="proyecto-electronica" class="proyecto-card" data-categoria="electronica">
+          <div class="proyecto-img">
+           
+            <img src="C:\Users\oscar\Desktop\portafolio\imagenes\prototipo.png" alt="Limpiador ultrasónico de inyectores">
+          </div>
+          <div class="proyecto-body">
+            <span class="badge">Electrónica</span>
+            <h3>Limpiador ultrasónico de inyectores</h3>
+            <p>Equipo de banco armado con circuito integrado NE555 y transistor de potencia para controlar pulsos de inyección durante limpieza ultrasónica.</p>
+            <span class="tecnologias">NE555 · Electrónica analógica · Pruebas de banco</span>
+          </div>
+        </article>
+
+        <!--Proyectos de cad y escolares-->
+        <article id="proyecto-cad" class="proyecto-card" data-categoria="ingenieria">
+          <div class="proyecto-img">
+            
+            <img src="C:\Users\oscar\Desktop\portafolio\imagenes\dron.png" alt="Banco de trabajo extensible para cajuela">
+          </div>
+          <div class="proyecto-body">
+            <span class="badge">Diseño CAD</span>
+            <h3>Diferentes armados en 3D por fusion 360</h3>
+            <p>Diferentes diseños en 3D por fusion 360, diseños mecanicos y modelados de materias como elementos mecanicos, diseño por computadora y transferencia de calor</p>
+            <span class="tecnologias">Fusion 360 · Diseño mecánico</span>
+          </div>
+        </article>
+
+        
+
+        <!--Proyecto de mi portafolio-->
+        <article id="proyecto-software" class="proyecto-card" data-categoria="software">
+          <div class="proyecto-img">
+           
+            <img src="C:\Users\oscar\Desktop\portafolio\imagenes\codigo.png" alt="Portafolio Web Interactivo">
+          </div>
+          <div class="proyecto-body">
+            <span class="badge">Software</span>
+            <h3>Mi portafolio web</h3>
+            <p>Mi sitio personal donde estan mis diferentes proyectos y experencia laboral</p>
+            <span class="tecnologias">HTML5 · CSS3 · JavaScript</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!--Mi experiencia laboral-->
+    <section id="experiencia" class="seccion contenedor">
+      <h2>Experiencia Laboral</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="fecha">Actualidad</span>
+          <h3>Servicio independiente de mecanica y diagnósticos</h3>
+          <p class="empresa">CDMX y Estado de México</p>
+          <p>Escaneo OBD2, diagnostico de fallas eléctricas con multímetro y diagramas, afinaciones y mantenimiento preventivo.</p>
+        </div>
+
+        <div class="timeline-item">
+          <span class="fecha">2023 - Actualidad (Periodo vacacional)</span>
+          <h3>IMA Automotriz</h3>
+          <p class="empresa">Taller mecanico</p>
+          <p>Diagnostico avanzado, resolución a problemas, suspensión, frenos y reparaciones mayores a motores</p>
+        </div>
+
+        <div class="timeline-item">
+          <span class="fecha">Experiencia previa</span>
+          <h3>Auxiliar de Ventas y almance</h3>
+          <p class="empresa">Tienda de plaza comercial</p>
+          <p>Atención a clientes, seguimiento de pedidos y control administrativo de inventarios.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor">
+      <p>© <span id="anio"></span> ESIME Ticomán</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
